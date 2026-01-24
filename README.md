@@ -182,7 +182,7 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 ## Contact
 
-<li><a href=''>Tony Mardyansyah</a></li>
+<li><a href='https://www.linkedin.com/in/tonmard/'>Tony Mardyansyah</a></li>
 <li><a href='https://www.linkedin.com/in/adhiya-pratama-p-e-7112b0122/'>Adhiya Pratama Putra Effendi</a></li>
 <li><a href='https://www.linkedin.com/in/galih-rashif-husaini/'>Galih Rashif Husaini</a></li>
 <li><a href='http://linkedin.com/in/iqlima-rahmawati'>Iqlima Rahmawati</a>
