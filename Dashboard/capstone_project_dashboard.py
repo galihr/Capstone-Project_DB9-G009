@@ -15,7 +15,7 @@ st.set_page_config(page_title="Pantau Pangan Dashboard", layout="wide")
 # =======================
 
 # Data utama (DATA CLEANED)
-all_df =  pd.read_csv(f"{BASE_DIR}data_cleaned.csv")
+all_df =  pd.read_csv(BASE_DIR, "data_cleaned.csv")
 
 # Buat kolom tanggal dari Tahun + bulan_num
 all_df["bulan_num"] = all_df["bulan_num"].fillna(1)
@@ -27,7 +27,7 @@ all_df["tanggal"] = pd.to_datetime(
 )
 
 # Data prediksi
-pred_df = pd.read_csv(f"{BASE_DIR}data_with_prediction.csv")
+pred_df = pd.read_csv(BASE_DIR, "data_with_prediction.csv")
 pred_df["tanggal"] = pd.to_datetime(pred_df["tanggal"])
 
 # =======================
@@ -35,7 +35,7 @@ pred_df["tanggal"] = pd.to_datetime(pred_df["tanggal"])
 # =======================
 
 with st.sidebar:
-    st.image(f"{BASE_DIR}logo1.jpg")
+    st.image(BASE_DIR, "logo1.jpg")
     st.title("Pantau Pangan")
 
     menu = st.radio("Pilih Menu:", ["Data Analysis", "Model Prediction"])
