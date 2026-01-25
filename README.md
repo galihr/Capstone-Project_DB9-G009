@@ -170,13 +170,17 @@ PantauPangan is a machine learning–based system designed to monitor, analyze, 
 
 
 ## Usage
-1. Download the APK from [here](https://drive.google.com/file/d/14xWhQk_C0Zi_e7KRtWUQkMjRsBNxaVw9/view?usp=drive_link).
-2. Install the app on your Android device.
-3. Follow the app instructions to capture or upload waste images and manage waste data efficiently.
+1. Open the application via the Streamlit Cloud link:
+   https://dashboard-pantaupangan-db9-g009.streamlit.app/
+2. The system will automatically load prepared commodity price data.
+3. Select the available menu on the sidebar:
+   - Data Analysis
+   - Model Prediction
+4. Choose the desired time range using the date filter.
+5. View analysis results, prediction charts, tables, and evaluation metrics displayed on the dashboard.
 
 
 ## License
-
 Distributed under the MIT License. See `LICENSE` for more information.
 
 
@@ -187,15 +191,3 @@ Distributed under the MIT License. See `LICENSE` for more information.
 <li><a href='https://www.linkedin.com/in/galih-rashif-husaini/'>Galih Rashif Husaini</a></li>
 <li><a href='http://linkedin.com/in/iqlima-rahmawati'>Iqlima Rahmawati</a>
 
-<!-- MARKDOWN LINKS & IMAGES -->
-<!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
-[contributors-shield]: 
-[contributors-url]: 
-[forks-shield]: 
-[forks-url]: 
-[stars-shield]: 
-[stars-url]:
-[issues-shield]: 
-[issues-url]: 
-[license-shield]: 
-[license-url]: 
