@@ -1,14 +1,8 @@
-[![Contributors][contributors-shield]][contributors-url]
-[![Forks][forks-shield]][forks-url]
-[![Stargazers][stars-shield]][stars-url]
-[![Issues][issues-shield]][issues-url]
-[![MIT License][license-shield]][license-url]
-
 <!-- PROJECT LOGO -->
 <br />
 <p align="center">
   <a href="https://github.com/galihr/Capstone-Project_DB9-G009">
-    <img src="https://github.com/galihr/Capstone-Project_DB9-G009/blob/master/Dashboard/logo.png" width='250dp' alt="Logo">
+    <img src="https://github.com/galihr/Capstone-Project_DB9-G009/blob/master/Dashboard/logo1.jpg" width='250dp' alt="Logo">
   </a>
 
   <h3 align="center">PantauPangan</h3>
