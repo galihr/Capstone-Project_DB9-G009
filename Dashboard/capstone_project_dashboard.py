@@ -2,6 +2,9 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
 import streamlit as st
+import os
+
+BASE_DIR = os.path.dirname(__file__)
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 
 sns.set(style="dark")
@@ -12,7 +15,7 @@ st.set_page_config(page_title="Pantau Pangan Dashboard", layout="wide")
 # =======================
 
 # Data utama (DATA CLEANED)
-all_df =  pd.read_csv("data_cleaned.csv")
+all_df =  pd.read_csv(f"{BASE_DIR}data_cleaned.csv")
 
 # Buat kolom tanggal dari Tahun + bulan_num
 all_df["bulan_num"] = all_df["bulan_num"].fillna(1)
@@ -24,7 +27,7 @@ all_df["tanggal"] = pd.to_datetime(
 )
 
 # Data prediksi
-pred_df = pd.read_csv("data_with_prediction.csv")
+pred_df = pd.read_csv(f"{BASE_DIR}data_with_prediction.csv")
 pred_df["tanggal"] = pd.to_datetime(pred_df["tanggal"])
 
 # =======================
@@ -32,7 +35,7 @@ pred_df["tanggal"] = pd.to_datetime(pred_df["tanggal"])
 # =======================
 
 with st.sidebar:
-    st.image("logo.png")
+    st.image(f"{BASE_DIR}logo1.jpg")
     st.title("Pantau Pangan")
 
     menu = st.radio("Pilih Menu:", ["Data Analysis", "Model Prediction"])
@@ -174,10 +177,11 @@ else:
     # === RESIDUAL ===
     st.subheader("📌 Residual (Error)")
 
+    pred_filtered = pred_filtered.copy()
     pred_filtered["error"] = (
-        pred_filtered["harga_rata_rata"]
-        - pred_filtered["prediksi_harga"]
-    )
+    pred_filtered["harga_rata_rata"]
+    - pred_filtered["prediksi_harga"]
+)
 
     fig, ax = plt.subplots(figsize=(12, 5))
     ax.plot(pred_filtered["tanggal"], pred_filtered["error"])
